@@ -1,7 +1,7 @@
 name: Pac-Man Contribution Graph
 
-# Switched off: the Pac-Man section is hidden in the README.
-# To turn it back on, restore the schedule and push triggers:
+# Switched off: the Pac-Man section was removed from the README.
+# To turn it back on, re-add it to the README and restore the schedule and push triggers:
 #   schedule:
 #     - cron: "30 18 * * *"   # Runs daily at 18:30 UTC
 #   push:
