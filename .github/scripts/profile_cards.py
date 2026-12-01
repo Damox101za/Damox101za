@@ -306,7 +306,9 @@ def main():
 
     p = CFG["profile"]
     md = ["<!-- Generated from profile.toml by .github/scripts/profile_cards.py. Edit profile.toml, not this file. -->",
-          "", pic("header", f'{p["name"]}, {p.get("role", "")}', 'width="100%"'), ""]
+          ""]
+    head = pic("header", f'{p["name"]}, {p.get("role", "")}', 'width="100%"')
+    md += [f'<a href="{esc(p["link"])}">{head}</a>' if p.get("link") else head, ""]
     buttons = CFG.get("buttons", [])
     if buttons:
         md += ["<p>"] + [f'  <a href="{esc(b["url"])}">{pic(f"btn-{i + 1}", b["label"], "height=\"40\"")}</a>'

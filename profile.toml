@@ -13,6 +13,7 @@ initials = "HK"
 role     = "IT Support Technician · Networks & Infrastructure"
 location = "Johannesburg, South Africa"
 education = "Higher Cert in IT (NQF 5) · Distinction · Cisco NetAcad"
+link     = "https://vusidigital.co.za/about"   # where clicking the profile card goes ("" for nowhere)
 
 [status]
 show = true
@@ -43,19 +44,13 @@ items = ["UniFi", "Juniper", "Dell", "Avaya", "SFP fibre switching",
 [[buttons]]
 label = "Email me"
 icon  = "mail"
-url   = "mailto:damox101za@gmail.com"
+url   = "mailto:damox101za@gmail.com,hiltonkholokholo@icloud.com"   # goes to both inboxes
 style = "primary"
 
 [[buttons]]
 label = "vusidigital.co.za"
 icon  = "globe"
 url   = "https://vusidigital.co.za/about"
-style = "default"
-
-[[buttons]]
-label = "iCloud Mail"
-icon  = "mail"
-url   = "mailto:hiltonkholokholo@icloud.com"
 style = "default"
 
 # Pinned project cards (shown two per row).
@@ -77,26 +72,21 @@ description = "Turns each row of an Excel sheet into a branded PDF with header a
 language = "Java"
 
 [[projects.items]]
-name = "IT Support Toolkit"
-url  = "https://github.com/Damox101za/xperien_technical_support"
-description = "Tooling for day-to-day technical support work"
-language = "TypeScript"
+name = "Vusi Erasa"
+url  = "https://github.com/Damox101za/erasa"
+description = "Signed, tamper-proof data-erasure certificates that anyone can verify by scanning a QR code"
+language = "Go"
 
 [[projects.items]]
-name = "Weekly Work Log"
-url  = "https://github.com/Damox101za/weeklogforXperien"
-description = "Weekly work-log tooling for tracking tasks and hours"
-language = "Python"
+name = "WinPE Erasure Client"
+url  = "https://github.com/Damox101za/winpe-client"
+description = "Boot-time drive-wipe client: runs the erasure, collects the report and uploads it"
+language = "Go"
 
 # "Currently building" board. Set show = false to hide it.
 [building]
 show  = true
 title = "Currently building"
-
-[[building.items]]
-title = "WinPE data sanitisation app"
-description = "Secure wiping for device decommissioning"
-stack = "WinPE"
 
 [[building.items]]
 title = "IT asset register"
