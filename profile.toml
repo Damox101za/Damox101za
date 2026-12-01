@@ -89,11 +89,6 @@ show  = true
 title = "Currently building"
 
 [[building.items]]
-title = "WinPE data sanitisation app"
-description = "Secure wiping for device decommissioning"
-stack = "WinPE"
-
-[[building.items]]
 title = "IT asset register"
 description = "Tracking hardware across its lifecycle"
 stack = "Next.js"
