@@ -3,9 +3,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img src="assets/header-dark.svg" width="100%" alt="Hilton Kholokholo, IT Support Technician · Networks &amp; Infrastructure" /></picture>
 
 <p>
-  <a href="mailto:damox101za@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-1-light.svg" /><img src="assets/btn-1-dark.svg" height="40" alt="Email me" /></picture></a>
+  <a href="mailto:damox101za@gmail.com,hiltonkholokholo@icloud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-1-light.svg" /><img src="assets/btn-1-dark.svg" height="40" alt="Email me" /></picture></a>
   <a href="https://vusidigital.co.za/about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-2-light.svg" /><img src="assets/btn-2-dark.svg" height="40" alt="vusidigital.co.za" /></picture></a>
-  <a href="mailto:hiltonkholokholo@icloud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-3-light.svg" /><img src="assets/btn-3-dark.svg" height="40" alt="iCloud Mail" /></picture></a>
 </p>
 
 ### Pinned projects

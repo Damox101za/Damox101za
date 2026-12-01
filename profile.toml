@@ -43,19 +43,13 @@ items = ["UniFi", "Juniper", "Dell", "Avaya", "SFP fibre switching",
 [[buttons]]
 label = "Email me"
 icon  = "mail"
-url   = "mailto:damox101za@gmail.com"
+url   = "mailto:damox101za@gmail.com,hiltonkholokholo@icloud.com"   # goes to both inboxes
 style = "primary"
 
 [[buttons]]
 label = "vusidigital.co.za"
 icon  = "globe"
 url   = "https://vusidigital.co.za/about"
-style = "default"
-
-[[buttons]]
-label = "iCloud Mail"
-icon  = "mail"
-url   = "mailto:hiltonkholokholo@icloud.com"
 style = "default"
 
 # Pinned project cards (shown two per row).
