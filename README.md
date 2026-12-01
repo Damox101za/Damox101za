@@ -1,6 +1,6 @@
 <!-- Generated from profile.toml by .github/scripts/profile_cards.py. Edit profile.toml, not this file. -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img src="assets/header-dark.svg" width="100%" alt="Hilton Kholokholo, IT Support Technician · Networks &amp; Infrastructure" /></picture>
+<a href="https://vusidigital.co.za/about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img src="assets/header-dark.svg" width="100%" alt="Hilton Kholokholo, IT Support Technician · Networks &amp; Infrastructure" /></picture></a>
 
 <p>
   <a href="mailto:damox101za@gmail.com,hiltonkholokholo@icloud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-1-light.svg" /><img src="assets/btn-1-dark.svg" height="40" alt="Email me" /></picture></a>

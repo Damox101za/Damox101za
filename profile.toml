@@ -13,6 +13,7 @@ initials = "HK"
 role     = "IT Support Technician · Networks & Infrastructure"
 location = "Johannesburg, South Africa"
 education = "Higher Cert in IT (NQF 5) · Distinction · Cisco NetAcad"
+link     = "https://vusidigital.co.za/about"   # where clicking the profile card goes ("" for nowhere)
 
 [status]
 show = true
