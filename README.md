@@ -1,50 +1,46 @@
-<h1 align="center">Hi, I'm Hilton Kholokholo 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+  <img src="assets/header-dark.svg" width="100%" alt="Hilton Kholokholo, IT Support Technician in Johannesburg, open to Tier 3 / Senior Support roles" />
+</picture>
 
-<p align="center">
-  <a href="https://vusidigital.co.za/about"><img src="https://img.shields.io/badge/vusidigital.co.za-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="vusidigital.co.za" /></a>
-  <a href="mailto:damox101za@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="mailto:hiltonkholokholo@icloud.com"><img src="https://img.shields.io/badge/iCloud%20Mail-3693F3?style=for-the-badge&logo=icloud&logoColor=white" alt="iCloud Mail" /></a>
+<p>
+  <a href="https://vusidigital.co.za/about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-website-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-website-light.svg" /><img src="assets/btn-website-dark.svg" height="34" alt="vusidigital.co.za" /></picture></a>
+  <a href="mailto:damox101za@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-gmail-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-gmail-light.svg" /><img src="assets/btn-gmail-dark.svg" height="34" alt="Gmail" /></picture></a>
+  <a href="mailto:hiltonkholokholo@icloud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-icloud-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-icloud-light.svg" /><img src="assets/btn-icloud-dark.svg" height="34" alt="iCloud Mail" /></picture></a>
 </p>
 
-IT Support Technician in Randburg, Johannesburg: enterprise support, network infrastructure, hardware troubleshooting and secure data destruction. Outside the day job I build tools that solve real ops problems.
+### Pinned projects
 
-- 🎓 Higher Certificate in IT (NQF 5), Mancosa, with distinction · Cisco Networking Academy
-- 🔌 Day to day: UniFi, Juniper, Dell, Avaya, SFP fibre switching, decommissioning and data sanitisation
-- 💼 Open to Tier 3 / Senior Technical Support roles (corporate & FinTech, Johannesburg)
-
-## 🧠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,js,bash,react,nextjs,nodejs,linux,windows,git,docker&theme=dark" alt="Python, Java, TypeScript, JavaScript, Bash, React, Next.js, Node.js, Linux, Windows, Git, Docker" />
+<p>
+  <a href="https://github.com/Damox101za/ApplesOnly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-applesonly-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-applesonly-light.svg" /><img src="assets/repo-applesonly-dark.svg" width="49%" alt="ApplesOnly: personal habits, journal and goals tracker" /></picture></a>
+  <a href="https://github.com/Damox101za/index_2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-index-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-index-light.svg" /><img src="assets/repo-index-dark.svg" width="49%" alt="index_2.0: turns each row of an Excel sheet into a branded PDF" /></picture></a>
+  <a href="https://github.com/Damox101za/xperien_technical_support"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-toolkit-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-toolkit-light.svg" /><img src="assets/repo-toolkit-dark.svg" width="49%" alt="IT Support Toolkit: tooling for technical support work" /></picture></a>
+  <a href="https://github.com/Damox101za/weeklogforXperien"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-worklog-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/repo-worklog-light.svg" /><img src="assets/repo-worklog-dark.svg" width="49%" alt="Weekly Work Log: weekly work-log tooling" /></picture></a>
 </p>
 
-## 🚀 Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/building-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/building-light.svg" />
+  <img src="assets/building-dark.svg" width="100%" alt="Currently building: WinPE data sanitisation app, IT asset register, anti-money-laundering detection" />
+</picture>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**ApplesOnly**](https://github.com/Damox101za/ApplesOnly) | Personal habits, journal and goals tracker | Node.js |
-| [**index_2.0**](https://github.com/Damox101za/index_2.0) | Turns each row of an Excel sheet into a branded PDF | Java |
-| [**IT Support Toolkit**](https://github.com/Damox101za/xperien_technical_support) | Technical support tooling | TypeScript |
-| [**Weekly Work Log**](https://github.com/Damox101za/weeklogforXperien) | Weekly work-log tooling | Python |
+### Tech stack
 
-**Currently building:** a WinPE data sanitisation app, an IT asset register (Next.js), and an anti-money-laundering detection dashboard (Python ML + Next.js).
+<img src="https://skillicons.dev/icons?i=python,java,ts,js,bash,react,nextjs,nodejs,linux,windows,git,docker&theme=dark" alt="Python, Java, TypeScript, JavaScript, Bash, React, Next.js, Node.js, Linux, Windows, Git, Docker" />
 
-## 📊 Activity
+### Activity
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/network-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/network-graph-light.svg" />
-    <img alt="My contributions as a network: a data packet travels from a core switch through each active day, lighting it up" src="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/network-graph-dark.svg" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/network-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/network-graph-light.svg" />
+  <img width="100%" alt="My contributions as a network: a data packet travels from a core switch through each active day, lighting it up" src="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/network-graph-dark.svg" />
+</picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/kaiju-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/kaiju-graph-light.svg" />
-    <img alt="A pixel-art kaiju stomps through a city where each building is a week of my contributions" src="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/kaiju-graph-dark.svg" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/kaiju-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/kaiju-graph-light.svg" />
+  <img width="100%" alt="A pixel-art kaiju stomps through a city where each building is a week of my contributions" src="https://raw.githubusercontent.com/Damox101za/damox101za/graphs/kaiju-graph-dark.svg" />
+</picture>
 
-> *"Nothing is impossible, but everything has its limits."*
+<sub><i>"Nothing is impossible, but everything has its limits."</i></sub>

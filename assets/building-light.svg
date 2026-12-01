@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="220" viewBox="0 0 830 220" role="img" aria-label="Currently building: WinPE data sanitisation app (WinPE); IT asset register (Next.js); Anti-money-laundering detection (Python · Next.js)">
+<title>Currently building: WinPE data sanitisation app (WinPE); IT asset register (Next.js); Anti-money-laundering detection (Python · Next.js)</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}@keyframes p{0%,100%{opacity:1}50%{opacity:.35}} .pulse{animation:p 2s ease-in-out infinite}</style>
+<rect x="0.5" y="0.5" width="829" height="219" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0.5 8.5a8 8 0 0 1 8-8h813a8 8 0 0 1 8 8v43h-829z" fill="#f6f8fa"/>
+<line x1="0.5" y1="51.5" x2="829.5" y2="51.5" stroke="#d0d7de"/>
+<circle cx="26" cy="26" r="7" fill="none" stroke="#9a6700" stroke-width="2"/><circle cx="26" cy="26" r="2.5" fill="#9a6700"/>
+<text x="44" y="31" font-size="14" font-weight="600" fill="#1f2328">Currently building</text>
+<text x="810" y="31" font-size="13" fill="#59636e" text-anchor="end">3 in progress</text>
+<circle class="pulse" cx="26" cy="80" r="5" fill="#9a6700" style="animation-delay:0.0s"/><text x="44" y="77" font-size="14" font-weight="600" fill="#1f2328">WinPE data sanitisation app</text><text x="44" y="96" font-size="12" fill="#59636e">Secure wiping for device decommissioning</text>
+<rect x="658" y="68" width="56" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="686" y="84" font-size="12" fill="#59636e" text-anchor="middle" class="m">WinPE</text><rect x="724" y="68" width="86" height="24" rx="12" fill="#fff8c5"/><text x="767" y="84" font-size="12" font-weight="500" fill="#9a6700" text-anchor="middle">In progress</text>
+<line x1="0.5" y1="108.5" x2="829.5" y2="108.5" stroke="#d0d7de"/>
+<circle class="pulse" cx="26" cy="136" r="5" fill="#9a6700" style="animation-delay:0.5s"/><text x="44" y="133" font-size="14" font-weight="600" fill="#1f2328">IT asset register</text><text x="44" y="152" font-size="12" fill="#59636e">Tracking hardware across its lifecycle</text>
+<rect x="644" y="124" width="70" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="679" y="140" font-size="12" fill="#59636e" text-anchor="middle" class="m">Next.js</text><rect x="724" y="124" width="86" height="24" rx="12" fill="#fff8c5"/><text x="767" y="140" font-size="12" font-weight="500" fill="#9a6700" text-anchor="middle">In progress</text>
+<line x1="0.5" y1="164.5" x2="829.5" y2="164.5" stroke="#d0d7de"/>
+<circle class="pulse" cx="26" cy="192" r="5" fill="#9a6700" style="animation-delay:1.0s"/><text x="44" y="189" font-size="14" font-weight="600" fill="#1f2328">Anti-money-laundering detection</text><text x="44" y="208" font-size="12" fill="#59636e">ML models with a live dashboard</text>
+<rect x="579" y="180" width="135" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="646" y="196" font-size="12" fill="#59636e" text-anchor="middle" class="m">Python · Next.js</text><rect x="724" y="180" width="86" height="24" rx="12" fill="#fff8c5"/><text x="767" y="196" font-size="12" font-weight="500" fill="#9a6700" text-anchor="middle">In progress</text>
+</svg>

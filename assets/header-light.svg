@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="300" viewBox="0 0 830 300" role="img" aria-label="Hilton Kholokholo, IT Support Technician in Johannesburg, open to Tier 3 / Senior Support roles">
+<title>Hilton Kholokholo, IT Support Technician in Johannesburg, open to Tier 3 / Senior Support roles</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}@keyframes p{0%,100%{opacity:1}50%{opacity:.35}} .pulse{animation:p 2s ease-in-out infinite}</style>
+<rect x="0.5" y="0.5" width="829" height="299" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0.5 12.5a12 12 0 0 1 12-12h805a12 12 0 0 1 12 12v28h-829z" fill="#f6f8fa"/>
+<line x1="0.5" y1="40.5" x2="829.5" y2="40.5" stroke="#d0d7de"/>
+<circle cx="22" cy="20.5" r="6" fill="#ff5f57"/><circle cx="42" cy="20.5" r="6" fill="#febc2e"/><circle cx="62" cy="20.5" r="6" fill="#28c840"/>
+<text x="415.0" y="25" font-size="12" fill="#59636e" text-anchor="middle" class="m">~/damox101za/profile</text>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8250df"/><stop offset="1" stop-color="#0969da"/></linearGradient></defs>
+<circle cx="80" cy="112" r="44" fill="url(#g)"/>
+<text x="80" y="124" font-size="32" font-weight="600" fill="#ffffff" text-anchor="middle">HK</text>
+<text x="148" y="98" font-size="26" font-weight="600" fill="#1f2328">Hilton Kholokholo</text>
+<text x="148" y="124" font-size="16" fill="#59636e">IT Support Technician · Networks &amp; Infrastructure</text>
+<g fill="#59636e" font-size="13"><path transform="translate(148 138)" d="M8 0a5.5 5.5 0 0 1 5.5 5.5c0 3.6-3.9 7.8-5.1 9a.6.6 0 0 1-.8 0c-1.2-1.2-5.1-5.4-5.1-9A5.5 5.5 0 0 1 8 0zm0 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/><text x="168" y="151">Johannesburg, South Africa</text><path transform="translate(352 139)" d="M8 0l8 4-8 4-8-4zM3 6.5v3.5c0 1.4 2.2 3 5 3s5-1.6 5-3V6.5L8 9z"/><text x="374" y="151">Higher Cert in IT (NQF 5) · Distinction · Cisco NetAcad</text></g>
+<rect x="523" y="62" width="283" height="26" rx="13" fill="#dafbe1" stroke="#1a7f37" stroke-opacity=".4"/><circle class="pulse" cx="538" cy="75" r="4" fill="#1a7f37"/><text x="549" y="79" font-size="12" font-weight="500" fill="#1a7f37">Open to Tier 3 / Senior Support roles</text>
+<line x1="24" y1="184.5" x2="806" y2="184.5" stroke="#d0d7de"/>
+<text x="24" y="210" font-size="12" font-weight="600" fill="#59636e" letter-spacing=".5">DAY TO DAY</text>
+<rect x="24" y="224" width="59" height="24" rx="12" fill="#ddf4ff"/><text x="54" y="240" font-size="12" font-weight="500" fill="#0969da" text-anchor="middle">UniFi</text>
+<rect x="91.2" y="224" width="74" height="24" rx="12" fill="#ddf4ff"/><text x="128" y="240" font-size="12" font-weight="500" fill="#0969da" text-anchor="middle">Juniper</text>
+<rect x="173.28" y="224" width="52" height="24" rx="12" fill="#ddf4ff"/><text x="199" y="240" font-size="12" font-weight="500" fill="#0969da" text-anchor="middle">Dell</text>
+<rect x="233.04" y="224" width="59" height="24" rx="12" fill="#ddf4ff"/><text x="263" y="240" font-size="12" font-weight="500" fill="#0969da" text-anchor="middle">Avaya</text>
+<rect x="300.24" y="224" width="163" height="24" rx="12" fill="#ddf4ff"/><text x="382" y="240" font-size="12" font-weight="500" fill="#0969da" text-anchor="middle">SFP fibre switching</text>
+<rect x="471.6" y="224" width="148" height="24" rx="12" fill="#ddf4ff"/><text x="546" y="240" font-size="12" font-weight="500" fill="#0969da" text-anchor="middle">Isolated networks</text>
+<rect x="628.08" y="224" width="134" height="24" rx="12" fill="#ddf4ff"/><text x="695" y="240" font-size="12" font-weight="500" fill="#0969da" text-anchor="middle">Decommissioning</text>
+<rect x="24" y="256" width="148" height="24" rx="12" fill="#ddf4ff"/><text x="98" y="272" font-size="12" font-weight="500" fill="#0969da" text-anchor="middle">Data sanitisation</text>
+</svg>
