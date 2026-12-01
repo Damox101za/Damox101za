@@ -72,16 +72,16 @@ description = "Turns each row of an Excel sheet into a branded PDF with header a
 language = "Java"
 
 [[projects.items]]
-name = "IT Support Toolkit"
-url  = "https://github.com/Damox101za/xperien_technical_support"
-description = "Tooling for day-to-day technical support work"
-language = "TypeScript"
+name = "Vusi Erasa"
+url  = "https://github.com/Damox101za/erasa"
+description = "Signed, tamper-proof data-erasure certificates that anyone can verify by scanning a QR code"
+language = "Go"
 
 [[projects.items]]
-name = "Weekly Work Log"
-url  = "https://github.com/Damox101za/weeklogforXperien"
-description = "Weekly work-log tooling for tracking tasks and hours"
-language = "Python"
+name = "WinPE Erasure Client"
+url  = "https://github.com/Damox101za/winpe-client"
+description = "Boot-time drive-wipe client: runs the erasure, collects the report and uploads it"
+language = "Go"
 
 # "Currently building" board. Set show = false to hide it.
 [building]
