@@ -1,0 +1,119 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Profile settings
+#
+#  Edit this file and push it to main. A GitHub Action then rebuilds the
+#  cards in assets/ and README.md for you (no need to touch those yourself).
+#
+#  To preview locally:  python3 .github/scripts/profile_cards.py
+# ─────────────────────────────────────────────────────────────────────────────
+
+[profile]
+name     = "Hilton Kholokholo"
+initials = "HK"
+role     = "IT Support Technician · Networks & Infrastructure"
+location = "Johannesburg, South Africa"
+education = "Higher Cert in IT (NQF 5) · Distinction · Cisco NetAcad"
+
+[status]
+show = true
+text = "Open to Tier 3 / Senior Support roles"
+color = "green"            # green, yellow, blue, purple or red
+
+[theme]
+accent  = "#7c3aed"        # main colour: avatar, cover art, highlights
+accent2 = "#2f81f7"        # second colour for gradients
+
+# Cover art across the top of the profile card.
+#   style: "circuit", "waves", "constellation", "grid" or "none"
+#   seed:  any number; change it to get a different random layout
+#   animate: true for moving art, false for still
+[art]
+style   = "circuit"
+seed    = 7
+animate = true
+
+[tags]
+title = "DAY TO DAY"
+items = ["UniFi", "Juniper", "Dell", "Avaya", "SFP fibre switching",
+         "Isolated networks", "Decommissioning", "Data sanitisation"]
+
+# Buttons under the profile card. Add, remove or reorder freely.
+#   icon:  mail, globe, link, person, briefcase, phone, github, linkedin
+#   style: "primary" (filled, accent colour) or "default" (outlined)
+[[buttons]]
+label = "Email me"
+icon  = "mail"
+url   = "mailto:damox101za@gmail.com"
+style = "primary"
+
+[[buttons]]
+label = "vusidigital.co.za"
+icon  = "globe"
+url   = "https://vusidigital.co.za/about"
+style = "default"
+
+[[buttons]]
+label = "iCloud Mail"
+icon  = "mail"
+url   = "mailto:hiltonkholokholo@icloud.com"
+style = "default"
+
+# Pinned project cards (shown two per row).
+#   language colours: JavaScript, TypeScript, Python, Java, C#, Go, Rust,
+#   HTML, CSS, Shell, PowerShell. Anything else shows grey.
+[projects]
+title = "Pinned projects"
+
+[[projects.items]]
+name = "ApplesOnly"
+url  = "https://github.com/Damox101za/ApplesOnly"
+description = "Personal habits, journal and goals tracker"
+language = "JavaScript"
+
+[[projects.items]]
+name = "index_2.0"
+url  = "https://github.com/Damox101za/index_2.0"
+description = "Turns each row of an Excel sheet into a branded PDF with header and footer images"
+language = "Java"
+
+[[projects.items]]
+name = "IT Support Toolkit"
+url  = "https://github.com/Damox101za/xperien_technical_support"
+description = "Tooling for day-to-day technical support work"
+language = "TypeScript"
+
+[[projects.items]]
+name = "Weekly Work Log"
+url  = "https://github.com/Damox101za/weeklogforXperien"
+description = "Weekly work-log tooling for tracking tasks and hours"
+language = "Python"
+
+# "Currently building" board. Set show = false to hide it.
+[building]
+show  = true
+title = "Currently building"
+
+[[building.items]]
+title = "WinPE data sanitisation app"
+description = "Secure wiping for device decommissioning"
+stack = "WinPE"
+
+[[building.items]]
+title = "IT asset register"
+description = "Tracking hardware across its lifecycle"
+stack = "Next.js"
+
+[[building.items]]
+title = "Anti-money-laundering detection"
+description = "ML models with a live dashboard"
+stack = "Python · Next.js"
+
+# Icons from skillicons.dev (see https://skillicons.dev for names).
+[tech]
+show  = true
+title = "Tech stack"
+icons = ["python", "java", "ts", "js", "bash", "react", "nextjs", "nodejs",
+         "linux", "windows", "git", "docker"]
+
+[footer]
+quote = "Nothing is impossible, but everything has its limits."

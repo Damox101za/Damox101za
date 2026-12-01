@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="40" viewBox="0 0 194 40" role="img" aria-label="vusidigital.co.za">
+<title>vusidigital.co.za</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}.pulse{animation:pulse 2s ease-in-out infinite}@keyframes drift{to{transform:translateX(-200px)}}@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}</style>
+<rect x="0.5" y="0.5" width="193" height="39" rx="20" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(16 12)"><circle cx="8" cy="8" r="6.75" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="8" cy="8" rx="2.9" ry="6.75" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M1.5 8h13" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="40" y="25" font-size="14" font-weight="600" fill="#1f2328">vusidigital.co.za</text>
+</svg>
