@@ -53,6 +53,12 @@ icon  = "globe"
 url   = "https://vusidigital.co.za/about"
 style = "default"
 
+[[buttons]]
+label = "LinkedIn"
+icon  = "linkedin"
+url   = "https://www.linkedin.com/in/hilton-k-a824361a8/"
+style = "default"
+
 # Pinned project cards (shown two per row).
 #   language colours: JavaScript, TypeScript, Python, Java, C#, Go, Rust,
 #   HTML, CSS, Shell, PowerShell. Anything else shows grey.
