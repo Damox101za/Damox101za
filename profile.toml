@@ -110,6 +110,7 @@ icons = ["python", "java", "ts", "js", "bash", "react", "nextjs", "nodejs",
 [ai]
 show  = true
 title = "AI tools"
+text  = "I use Claude and Claude Code to build my projects, write scripts that automate IT support work, troubleshoot networks and keep learning new tech."
 
 [[ai.items]]
 name  = "Claude"
