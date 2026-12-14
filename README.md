@@ -22,4 +22,11 @@
 
 <img src="https://skillicons.dev/icons?i=python,java,ts,js,bash,react,nextjs,nodejs,linux,windows,git,docker&theme=dark" alt="python, java, ts, js, bash, react, nextjs, nodejs, linux, windows, git, docker" />
 
+### AI tools
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code" />
+</p>
+
 <sub><i>"Nothing is impossible, but everything has its limits."</i></sub>

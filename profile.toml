@@ -105,5 +105,21 @@ title = "Tech stack"
 icons = ["python", "java", "ts", "js", "bash", "react", "nextjs", "nodejs",
          "linux", "windows", "git", "docker"]
 
+# AI tools I use, shown as badges under the tech stack.
+#   logo:  a Simple Icons name (see https://simpleicons.org), color: hex without #
+[ai]
+show  = true
+title = "AI tools"
+
+[[ai.items]]
+name  = "Claude"
+logo  = "claude"
+color = "D97757"
+
+[[ai.items]]
+name  = "Claude Code"
+logo  = "claude"
+color = "D97757"
+
 [footer]
 quote = "Nothing is impossible, but everything has its limits."
