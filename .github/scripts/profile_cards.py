@@ -11,6 +11,7 @@ import random
 import sys
 import tomllib
 from pathlib import Path
+from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parents[2])
@@ -325,9 +326,18 @@ def main():
     if tech.get("show", False) and tech.get("icons"):
         md += [f'### {tech.get("title", "Tech stack")}', "",
                f'<img src="https://skillicons.dev/icons?i={",".join(tech["icons"])}&theme=dark" alt="{esc(", ".join(tech["icons"]))}" />', ""]
-    quote = CFG.get("footer", {}).get("quote")
-    if quote:
-        md += [f"<sub><i>\"{esc(quote)}\"</i></sub>", ""]
+    ai = CFG.get("ai", {})
+    if ai.get("show", False) and ai.get("items"):
+        md += [f'### {ai.get("title", "AI tools")}', "", "<p>"]
+        for it in ai["items"]:
+            label = quote(it["name"].replace("-", "--").replace("_", "__"))
+            src = (f'https://img.shields.io/badge/{label}-{it.get("color", "555555").lstrip("#")}'
+                   f'?style=for-the-badge&logo={quote(it.get("logo", ""))}&logoColor=white')
+            md.append(f'  <img src="{esc(src)}" alt="{esc(it["name"])}" />')
+        md += ["</p>", ""]
+    footer_quote = CFG.get("footer", {}).get("quote")
+    if footer_quote:
+        md += [f"<sub><i>\"{esc(footer_quote)}\"</i></sub>", ""]
     (ROOT / "README.md").write_text("\n".join(md), encoding="utf-8")
     print(f"Wrote README.md and {len(files)} SVGs to {ASSETS}")
 
