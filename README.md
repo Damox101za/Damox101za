@@ -24,6 +24,8 @@
 
 ### AI tools
 
+I use Claude and Claude Code to build my projects, write scripts that automate IT support work, troubleshoot networks and keep learning new tech.
+
 <p>
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code" />

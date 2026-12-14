@@ -328,7 +328,10 @@ def main():
                f'<img src="https://skillicons.dev/icons?i={",".join(tech["icons"])}&theme=dark" alt="{esc(", ".join(tech["icons"]))}" />', ""]
     ai = CFG.get("ai", {})
     if ai.get("show", False) and ai.get("items"):
-        md += [f'### {ai.get("title", "AI tools")}', "", "<p>"]
+        md += [f'### {ai.get("title", "AI tools")}', ""]
+        if ai.get("text"):
+            md += [esc(ai["text"]), ""]
+        md += ["<p>"]
         for it in ai["items"]:
             label = quote(it["name"].replace("-", "--").replace("_", "__"))
             src = (f'https://img.shields.io/badge/{label}-{it.get("color", "555555").lstrip("#")}'
