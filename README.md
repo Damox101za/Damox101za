@@ -5,6 +5,7 @@
 <p>
   <a href="mailto:damox101za@gmail.com,hiltonkholokholo@icloud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-1-light.svg" /><img src="assets/btn-1-dark.svg" height="40" alt="Email me" /></picture></a>
   <a href="https://vusidigital.co.za/about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-2-light.svg" /><img src="assets/btn-2-dark.svg" height="40" alt="vusidigital.co.za" /></picture></a>
+  <a href="https://www.linkedin.com/in/hilton-k-a824361a8/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-3-light.svg" /><img src="assets/btn-3-dark.svg" height="40" alt="LinkedIn" /></picture></a>
 </p>
 
 ### Pinned projects
